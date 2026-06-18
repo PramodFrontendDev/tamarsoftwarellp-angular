@@ -1,0 +1,25 @@
+<nav class="navbar" [class.scrolled]="isScrolled()">
+  <div class="nav-container">
+    <a class="logo" routerLink="/">
+      <img src="https://pramodfrontenddev.github.io/tamarsoftware2/images/logo.png" alt="Tamar Software" />
+    </a>
+
+    <ul class="nav-links" [class.open]="menuOpen()">
+      @for (link of navLinks; track link.path) {
+        <li>
+          <a [routerLink]="link.path" routerLinkActive="active" (click)="menuOpen.set(false)">
+            {{ link.label }}
+
+            <i ></i>
+          </a>
+        </li>
+      }
+    </ul>
+
+    <button class="hamburger" (click)="toggleMenu()" aria-label="Toggle menu">
+      <span [class.open]="menuOpen()"></span>
+      <span [class.open]="menuOpen()"></span>
+      <span [class.open]="menuOpen()"></span>
+    </button>
+  </div>
+</nav>

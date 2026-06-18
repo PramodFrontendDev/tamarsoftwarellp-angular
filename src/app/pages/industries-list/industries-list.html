@@ -1,0 +1,41 @@
+<app-navbar></app-navbar>
+
+
+<inner-hero
+    breadcrumb="INDUSTRIES"
+    title="Industries We Serve",
+    description="Delivering industry-focused digital solutions tailored to the unique challenges and opportunities of diverse business sectors."
+></inner-hero>
+
+<div class="services-grid-main">
+    <div class="section-content" style="text-align: center; margin-bottom: 40px;"><span class="ts-tag">Core
+            Capabilities</span>
+        <h2 class="ts-stitle">Solutions We Engineer</h2>
+        <p class="ts-ssub" style="margin: 10px auto 0;">A detailed, stacked flow list of our IT services built using
+            cutting-edge frameworks.</p>
+    </div>
+    <div class="container">
+        <section class="services-grid">
+            @for (industry of industries; track industry.title) {
+            <div class="service-card">
+                <div class="service-icon" [innerHTML]="industry.icon">
+                </div>
+
+                <h3>{{ industry.title }}</h3>
+
+                <p>{{ industry.description }}</p>
+
+                <ul>
+                    @for (feature of industry.features; track feature) {
+                    <li>{{ feature }}</li>
+                    }
+                </ul>
+
+            </div>
+
+            }
+        </section>
+    </div>
+</div>
+
+<app-footer></app-footer>

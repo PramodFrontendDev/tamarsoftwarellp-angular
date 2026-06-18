@@ -1,0 +1,177 @@
+.services-grid-main {
+    padding: 40px 0;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid #eee;
+  transition: .3s;
+  background-color: #fff;
+
+  &:hover {
+    transform: translateY(-8px);
+  }
+
+  .icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  h3 {
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+  }
+
+  p {
+    color: #666;
+    font-size: 14px;
+  }
+
+  ul {
+    margin-top: 20px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin-bottom: 0;
+  }
+
+  li {
+    color: #333;
+    display: inline-block;
+    background-color: #fafafa;
+    padding: 2px 10px;
+    border: solid 1px #ddd;
+    border-radius: 20px;
+    font-size: 12px;
+    
+
+    i {
+        color: #63b3ed;
+    }
+  }
+}
+
+.process .steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.step {
+  text-align: center;
+  padding: 24px;
+  border: 1px solid #eee;
+  border-radius: 16px;
+
+  span {
+    font-size: 28px;
+    font-weight: 700;
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  span {
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: #f5f5f5;
+  }
+}
+
+.cta {
+  text-align: center;
+
+  button {
+    padding: 14px 32px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+}
+.service-icon {
+    padding: 15px 10px;
+    background-color: #edf7ff;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    width: 50px;
+}
+.service-card {
+    transition: 0.5s;
+    &:hover {
+    box-shadow: 0 0 5px #ddd;
+
+        .service-icon {
+            background-color: #bbe3ff;
+            transition: 0.5s;
+
+        }
+    }
+}
+
+
+/* ── Service Steps (Workflow) ── */
+.ts-service-flow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.ts-step-card {
+    background: #fff;
+    border: 1px solid #e4e9f5;
+    border-radius: 12px;
+    padding: 28px;
+    position: relative;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    box-shadow: 0 2px 8px rgba(91, 140, 247, 0.03);
+}
+
+.ts-step-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px -8px rgba(91, 140, 247, 0.1), 0 4px 12px -4px rgba(91, 140, 247, 0.03);
+    border-color: rgba(91, 140, 247, 0.2);
+}
+
+.ts-step-number {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: 700;
+    color: rgba(91, 140, 247, 0.12);
+}
+
+.ts-step-icon {
+    font-size: 24px;
+    color: #5b8cf7;
+    margin-bottom: 16px;
+}
+
+.ts-step-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0d1b3e;
+    margin-bottom: 8px;
+}
+
+.ts-step-desc {
+    font-size: 13px;
+    color: #475467;
+    line-height: 1.6;
+}

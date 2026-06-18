@@ -1,0 +1,155 @@
+
+/* ── Career Accordion / List ── */
+.ts-career-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 56px;
+}
+
+.ts-benefit-card {
+    background: #fff;
+    border: 1px solid #e4e9f5;
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(91, 140, 247, 0.03);
+}
+
+.ts-benefit-icon {
+    font-size: 28px;
+    color: #5b8cf7;
+    margin-bottom: 12px;
+}
+
+.ts-benefit-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0d1b3e;
+    margin-bottom: 6px;
+}
+
+.ts-benefit-desc {
+    font-size: 13px;
+    color: #475467;
+    line-height: 1.5;
+}
+
+.ts-job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.ts-job-card {
+    background: #ffffff;
+    border: 1px solid #e4e9f5;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.25s, box-shadow 0.25s;
+    box-shadow: 0 2px 8px rgba(91, 140, 247, 0.03);
+}
+
+.ts-job-card:hover {
+    border-color: #5b8cf7;
+    box-shadow: 0 12px 32px -8px rgba(91, 140, 247, 0.1), 0 4px 12px -4px rgba(91, 140, 247, 0.03);
+}
+
+.ts-job-header {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+}
+
+.ts-job-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.ts-job-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0d1b3e;
+}
+
+.ts-job-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.ts-job-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: #7b8ab0;
+    background: #f3f6f9;
+    padding: 3px 10px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+.ts-job-tag.tech {
+    color: #5b8cf7;
+    background: var(--ts-secondary-light);
+}
+
+.ts-job-toggle {
+    font-size: 20px;
+    color: #7b8ab0;
+    transition: transform 0.25s;
+}
+
+.ts-job-card.open .ts-job-toggle {
+    transform: rotate(180deg);
+    color: #5b8cf7;
+}
+
+.ts-job-body {
+    padding: 0 24px 24px;
+    border-top: 1px solid #f3f6f9;
+}
+
+.ts-job-section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0d1b3e;
+    margin: 20px 0 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.ts-job-body ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ts-job-body ul li {
+    font-size: 14px;
+    color: #475467;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+}
+
+.ts-job-body ul li::before {
+    content: '•';
+    color: #5b8cf7;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 14px;
+}
+
+.ts-job-actions {
+    margin-top: 24px;
+    display: flex;
+    justify-content: flex-end;
+}

@@ -1,0 +1,116 @@
+
+/* ── Alternating Block Flow List ── */
+.ts-flow-container {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    margin-top: 40px;
+    background-color: #fff;
+    // border: solid 1px #ddd;
+}
+.ts-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #5b8cf7;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.ts-flow-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.ts-flow-row:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.ts-flow-text {
+    flex: 1;
+    max-width: 540px;
+    padding: 30px;
+}
+
+.ts-flow-visual {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: #333;
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.ts-flow-visual img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.ts-flow-visual:hover {
+    transform: translateY(-4px);
+    box-shadow: #333;
+}
+
+.ts-flow-text h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0d1b3e;
+    margin-bottom: 16px;
+}
+
+.ts-flow-text p {
+    font-size: 15px;
+    color: #475467;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.ts-features-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.ts-features-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.ts-features-list li i {
+    color: #5b8cf7;
+    font-size: 16px;
+}
+
+.ts-metric-box {
+    display: inline-flex;
+    flex-direction: column;
+    background: #eef2fe;
+    border-left: 4px solid #5b8cf7;
+    padding: 12px 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.ts-metric-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #5b8cf7;
+}
+
+.ts-metric-label {
+    font-size: 12px;
+    color: #475467;
+    font-weight: 600;
+}

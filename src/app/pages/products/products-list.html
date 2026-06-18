@@ -1,0 +1,40 @@
+
+<app-navbar></app-navbar>
+<inner-hero
+    title="Our Products",
+    breadcrumb= "PRODUCTS",
+    description="Explore our innovative products designed to streamline operations, enhance productivity, and accelerate business growth."
+></inner-hero>
+
+<section class="ts-section">
+    <div class="container">
+        <div class="ts-flow-container">
+            <!-- track project.title; -->
+             @for (item of items; track item.category; let i = $index) {
+                       <div class="ts-flow-row">
+                <div class="ts-flow-text">
+                    <span class="ts-tag">{{item.category}}</span>
+                    <h3>{{item.title}}</h3>
+                    <p>{{item.description}}</p>
+                    <ul class="ts-features-list">
+                        @for (point of item.points; track point; let i = $index){
+                            <li><i class="ti ti-circle-check"></i> {{ point }}</li>
+                        }
+                        
+                    </ul>
+                    <div class="ts-metric-box">
+                        <span class="ts-metric-value">{{item.metric}}</span>
+                        <span class="ts-metric-label">{{item.metricLabel}}</span>
+                    </div>
+                </div>
+                <div class="ts-flow-visual">
+                    <img src="{{item.img}}" alt="">
+                </div>
+            </div>
+             }
+     
+        </div>
+    </div>
+</section>
+
+<app-footer></app-footer>

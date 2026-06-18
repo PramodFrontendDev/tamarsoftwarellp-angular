@@ -1,0 +1,98 @@
+<app-navbar></app-navbar>
+<inner-hero
+    title= 'Our Services',
+    breadcrumb= 'SERVICES',
+    description='From custom software development to cloud integration and digital transformation, we deliver innovative solutions that help businesses grow and succeed.'
+></inner-hero>
+
+<div class="services-grid-main">
+    <div class="section-content" style="text-align: center; margin-bottom: 40px;"><span class="ts-tag">Core Capabilities</span>
+        <h2 class="ts-stitle">Solutions We Engineer</h2>
+        <p class="ts-ssub" style="margin: 10px auto 0;">A detailed, stacked flow list of our IT services built using cutting-edge frameworks.</p>
+    </div>
+    <div class="container">
+        <section class="services-grid">
+
+            @for (service of services; track service.title) {
+
+            <div class="service-card">
+
+                <div class="service-icon" [innerHTML]="service.icon">
+                </div>
+
+                <h3>{{ service.title }}</h3>
+
+                <p>{{ service.description }}</p>
+
+                <ul>
+                    @for (feature of service.features; track feature) {
+                    <li>{{ feature }}</li>
+                    }
+                </ul>
+
+            </div>
+
+            }
+        </section>
+    </div>
+</div>
+<section class="ts-section" style="background: #f8f9fc; border-top: 1px solid #e3e6f0; border-bottom: 1px solid #e3e6f0;">
+    <div class="container">
+        <div class="section-content" style="text-align: center; margin-bottom: 48px;">
+            <span class="ts-tag">How We Work</span>
+            <h2 class="ts-stitle">Our Delivery Flow</h2>
+            <p class="ts-ssub" style="margin: 10px auto 0;">A step-by-step flow list of how we take projects from conceptual discovery to production support.</p>
+        </div>
+
+        <div class="ts-service-flow">
+            <!-- Step 1 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">01</div>
+                <div class="ts-step-icon"><i class="ti ti-search"></i></div>
+                <h3 class="ts-step-title">Discovery</h3>
+                <p class="ts-step-desc">We gather requirements, align on goals, and outline a detailed scope of work (SOW) with milestone dates.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">02</div>
+                <div class="ts-step-icon"><i class="ti ti-hierarchy-3"></i></div>
+                <h3 class="ts-step-title">Architecture</h3>
+                <p class="ts-step-desc">Our architects model databases, map out API endpoints, and select the optimal technology stacks.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">03</div>
+                <div class="ts-step-icon"><i class="ti ti-palette"></i></div>
+                <h3 class="ts-step-title">Design</h3>
+                <p class="ts-step-desc">We create beautiful wireframes, user journeys, and premium UI designs in Figma for review.</p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">04</div>
+                <div class="ts-step-icon"><i class="ti ti-code"></i></div>
+                <h3 class="ts-step-title">Development</h3>
+                <p class="ts-step-desc">Our senior engineers write clean, document-rich, and unit-tested code in organized agile sprints.</p>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">05</div>
+                <div class="ts-step-icon"><i class="ti ti-shield-check"></i></div>
+                <h3 class="ts-step-title">QA &amp; Deploy</h3>
+                <p class="ts-step-desc">Rigorous regression testing and load testing are executed before we deploy live on cloud staging environments.</p>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="ts-step-card">
+                <div class="ts-step-number">06</div>
+                <div class="ts-step-icon"><i class="ti ti-headset"></i></div>
+                <h3 class="ts-step-title">Support</h3>
+                <p class="ts-step-desc">We provide continuous server monitoring, software updates, security audits, and helpdesk support.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<app-footer></app-footer>

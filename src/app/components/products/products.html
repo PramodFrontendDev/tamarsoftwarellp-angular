@@ -1,0 +1,48 @@
+<section class="products-section">
+  <div class="section-container">
+    <div class="section-header">
+      <span class="section-tag">Built by Tamar Software</span>
+      <h2>Recent Projects</h2>
+      <p>A flow of custom platforms and advanced software systems built by our dedicated engineering team.</p>
+    </div>
+
+
+<div class="projects-list">
+<swiper-container slides-per-view="1" navigation="false" pagination="true" loop="true" autoplay-delay="3000">
+     @for (project of projects; track project.title; let i = $index) {
+        <swiper-slide>
+          <div class="project-card" [class.reverse]="i % 2 !== 0">
+            <div class="project-info">
+              <span class="project-tag">{{ project.tag }}</span>
+              <h3>{{ project.title }}</h3>
+              <p class="project-desc">{{ project.desc }}</p>
+              <ul class="project-points">
+                @for (point of project.points; track point) {
+                  <li><span class="dot"></span>{{ point }}</li>
+                }
+              </ul>
+              <div class="project-metric">
+                <span class="metric-value">{{ project.metric }}</span>
+                <span class="metric-label">{{ project.metricLabel }}</span>
+              </div>
+            </div>
+            <div class="project-img">
+              <img [src]="project.img" [alt]="project.title" />
+            </div>
+          </div>
+        </swiper-slide>
+      }
+
+
+</swiper-container>
+ </div>
+
+    <div class="products-cta">
+      <h3>Need a Custom Solution?</h3>
+      <p>Our engineers can design, build, and deploy solutions tailored specifically for your workflow.</p>
+      <a routerLink="/contact" class="btn-primary">Schedule A Call</a>
+    </div>
+  </div>
+</section>
+
+

@@ -1,0 +1,138 @@
+<app-navbar></app-navbar>
+<inner-hero
+    title = 'Contact Us',
+    breadcrumb= 'CONTACT',
+    description='Get in touch with our team to discuss your business needs and discover how we can help you achieve your goals.'
+></inner-hero>
+
+<section class="ts-section">
+    <div class="container">
+        <div class="ts-contact-grid">
+
+            <!-- Left Column: Contact Channels Flow List -->
+            <div class="ts-contact-channels">
+                <div class="section-content" style="margin-bottom: 12px;">
+                    <span class="ts-tag">Reach Out</span>
+                    <h2 class="ts-stitle">Contact Channels</h2>
+                    <p class="ts-ssub" style="margin-top: 8px;">A flow list of contact methods to get in touch with our
+                        team directly.</p>
+                </div>
+
+                <!-- Channel 1: Headquarters -->
+                <div class="ts-contact-item">
+                    <div class="ts-contact-icon"><i class="ti ti-map-pin"></i></div>
+                    <div>
+                        <div class="ts-contact-label">Headquarters</div>
+                        <div class="ts-contact-val">Tamar Software LLP,<br>Sector 62, Noida,<br>Uttar Pradesh, India
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Channel 2: Email -->
+                <div class="ts-contact-item">
+                    <div class="ts-contact-icon"><i class="ti ti-mail"></i></div>
+                    <div>
+                        <div class="ts-contact-label">Email Support</div>
+                        <div class="ts-contact-val">
+                            General: <a href="mailto:info@tamarsoftware.com">info@tamarsoftware.com</a><br>
+                            Sales: <a href="mailto:sales@tamarsoftware.com">sales@tamarsoftware.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Channel 3: Phone -->
+                <div class="ts-contact-item">
+                    <div class="ts-contact-icon"><i class="ti ti-phone"></i></div>
+                    <div>
+                        <div class="ts-contact-label">Call Us</div>
+                        <div class="ts-contact-val">
+                            Inquiries: <a href="tel:+91120000000">+91 120-XXXXXXX</a><br>
+                            Support: +91 99999 XXXXX
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Channel 4: Business Hours -->
+                <div class="ts-contact-item">
+                    <div class="ts-contact-icon"><i class="ti ti-clock"></i></div>
+                    <div>
+                        <div class="ts-contact-label">Business Hours</div>
+                        <div class="ts-contact-val">Monday - Friday:<br>9:00 AM - 6:00 PM (IST)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive Form -->
+            <div class="ts-form-card">
+                <div style="margin-bottom: 24px;">
+                    <h3 style="font-size: 20px; font-weight:700; color:#0d1b3e; margin-bottom: 6px;">Send Us A Message
+                    </h3>
+                    <p style="font-size: 13px; color:#5d6b8a; line-height: 1.5;">Fill out the form below, and our team
+                        will get back to you within 24 business hours.</p>
+                </div>
+
+                <form id="contact-form" action="#" onsubmit="handleContactSubmit(event)">
+                    <div class="ts-form-row">
+                        <div class="ts-form-group">
+                            <label class="ts-label" for="ct-name">Full Name</label>
+                            <input class="ts-input" type="text" id="ct-name" required="" placeholder="John Doe">
+                        </div>
+                        <div class="ts-form-group">
+                            <label class="ts-label" for="ct-email">Email Address</label>
+                            <input class="ts-input" type="email" id="ct-email" required=""
+                                placeholder="john@example.com">
+                        </div>
+                    </div>
+
+                    <div class="ts-form-row">
+                        <div class="ts-form-group">
+                            <label class="ts-label" for="ct-phone">Phone Number</label>
+                            <input class="ts-input" type="tel" id="ct-phone" required="" placeholder="+91 99999 99999">
+                        </div>
+                        <div class="ts-form-group">
+                            <label class="ts-label" for="ct-interest">Service of Interest</label>
+                            <select class="ts-select" id="ct-interest" required="">
+                                <option value="" disabled="" selected="">Select Service</option>
+                                <option value="web">Web Application Development</option>
+                                <option value="mobile">Mobile App Development</option>
+                                <option value="ai-ml">AI &amp; ML Solutions</option>
+                                <option value="cloud">Cloud &amp; DevOps Migration</option>
+                                <option value="other">Other Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="ts-form-group last">
+                        <label class="ts-label" for="ct-message">How can we help you?</label>
+                        <textarea class="ts-textarea" id="ct-message" required=""
+                            placeholder="Describe your software project goals, features, or timeline..."></textarea>
+                    </div>
+
+                    <button type="submit" class="ts-btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="ts-section" style="background: #f8f9fc; border-top: 1px solid #e3e6f0; border-bottom: 1px solid #e3e6f0; padding: 48px 0;">
+    <div class="container">
+        <div class="section-content" style="text-align: center; margin-bottom: 24px;">
+            <span class="ts-tag">Our Location</span>
+            <h3 class="ts-stitle" >Find Us in Noida</h3>
+        </div>
+        <div style="border: 1px solid #e3e6f0; border-radius: 16px; overflow: hidden; height: 300px; background: #eef2fe; display: flex; align-items: center; justify-content: center; position: relative;">
+            <div style="text-align: center; padding: 20px; z-index: 2;">
+                <div style="font-size: 48px; color: #5b8cf7; margin-bottom: 12px;"><i class="ti ti-map-2"></i></div>
+                <h4 style="font-size:16px; font-weight:700; color:#0d1b3e; margin-bottom:6px;">Tamar Software LLP</h4>
+                <p style="font-size:13px; color:#5d6b8a; max-width: 400px; line-height: 1.5;">Sector 62, Noida, Uttar Pradesh 201301, India</p>
+                <a href="https://maps.google.com" target="_blank" class="ts-btn-outline" style="display:inline-block; margin-top:16px; text-decoration:none; padding: 8px 20px; font-size:12px; border-radius:5px;">Open In Google Maps</a>
+            </div>
+            <!-- Mock grid coordinates visual effect background -->
+            <div class="ts-hero-grid" style="opacity: 0.5;"></div>
+        </div>
+    </div>
+</section>
+
+<app-footer></app-footer>

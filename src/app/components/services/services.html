@@ -1,0 +1,36 @@
+<section class="services-section">
+  <div class="container">
+    <div class="services-header">
+      <span class="services-eyebrow">What We Do</span>
+      <h2 class="services-title">building intelligent, scalable, and impact-driven digital solutions across industries.</h2>
+      <!-- <p class="services-subtitle">
+        Scroll through our core offerings — each built to solve real business challenges.
+      </p> -->
+    </div>
+  </div>
+  <div class="cards-scroll-area">
+    <div class="container">
+      @for (service of services; track service.id; let i = $index) {
+      <div class="service-card" [style.top]="getStickyTop(i)" [style.z-index]="getZIndex(i)"
+        [style.--accent-color]="service.accentColor">
+        <span class="card-number">{{ (i + 1).toString().padStart(2, '0') }}</span>
+        <div class="card-content">
+          <h3 class="card-title">{{ service.title }}</h3>
+          <p class="card-description">{{ service.description }}</p>
+
+          <ul class="card-tags">
+            @for (tag of service.tags; track tag) {
+            <li class="card-tag">{{ tag }}</li>
+            }
+          </ul>
+        </div>
+        <div class="card-img">
+          <img [src]="service.icon" [alt]="service.title + ' icon'"  />
+          <!-- <div class="card-accent-bar"></div> -->
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+
+</section>

@@ -1,0 +1,151 @@
+/* ── About Page Milestone Details ── */
+.proccess-card-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 40px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.proccess-card {
+    width: 25%;
+    border-top: solid 2px var(--ts-border);
+    padding-top: 16px;
+}
+
+.proccess-card-main h3 {
+    font-size: 13px;
+    color: #3d6fe8;
+    margin-bottom: 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.proccess-card-main .proccess-card-content p {
+    font-size: 14px;
+    color: #111;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+/* ── Timeline Flow List ── */
+.ts-timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 40px auto 0;
+    padding: 20px 0;
+}
+
+.ts-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    width: 2px;
+    background: #ddd;
+}
+
+.ts-timeline-item {
+    position: relative;
+    padding-left: 54px;
+    margin-bottom: 36px;
+}
+
+.ts-timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.ts-timeline-badge {
+    position: absolute;
+    left: 8px;
+    top: 2px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f8f9fc;
+    border: 2px solid #3d6fe8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3d6fe8;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+.ts-timeline-year {
+    font-size: 13px;
+    font-weight: 700;
+    color: #3d6fe8;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.ts-timeline-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.ts-timeline-desc {
+    font-size: 14px;
+    color: #111;
+    line-height: 1.6;
+}
+.about-content {
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.about-content p {
+    color: #333;
+    font-size: 15px;
+}
+.about-text {
+    width: 65%;
+}
+.about-img {
+    background-color: #fff;
+    border: solid 1px #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+
+    img {
+        border-radius: 5px;
+        width: 370px;
+    }
+}
+/* ── Section Headings ── */
+.ts-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #3d6fe8;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.ts-stitle {
+    font-size: 36px;
+    font-weight: 500;
+    color: #333;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+
+.ts-ssub {
+    font-size: 15px;
+    color: #444;
+    margin-top: 12px;
+    max-width: 580px;
+    line-height: 1.7;
+}
+

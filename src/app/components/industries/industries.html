@@ -1,0 +1,28 @@
+<section class="industries-section">
+  <div class="section-container">
+    <div class="section-header">
+      <span class="section-tag">Industries We Serve</span>
+      <h2>Industry-Specific Software Solutions</h2>
+      <p>We build scalable, secure and innovative digital solutions tailored to the unique challenges of every industry.</p>
+    </div>
+
+    <div class="industries-grid">
+      @for (industry of industries; track industry.name) {
+        <div class="industry-card">
+          <div class="industry-img">
+            <img [src]="industry.img" [alt]="industry.name" />
+            <div class="img-overlay"></div>
+            <h3>{{ industry.name }}</h3>
+          </div>
+          <ul class="industry-points">
+            @for (point of industry.points; track point) {
+              <li>
+                <span class="dot"></span>{{ point }}
+              </li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>

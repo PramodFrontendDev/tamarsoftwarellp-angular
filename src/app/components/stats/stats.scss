@@ -1,0 +1,48 @@
+.normal-section {
+  height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #bcb8ad;
+  color: #032f35;
+  visibility: hidden;
+}
+
+.horizontal-scroll-container {
+ position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.pin-wrap {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  height: 100vh;
+  will-change: transform;
+}
+
+.panel {
+  min-width: 100vw;
+  height: 100vh;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+
+  h2 {
+    color: #222;
+    font-size: 40px;
+
+  }
+}
+
+// Alternate colors for visualization
+// .panel-1 { background-color: #2c3e50; }
+// .panel-2 { background-color: #e74c3c; }
+// .panel-3 { background-color: #3498db; }
+// .panel-4 { background-color: #2ecc71; }

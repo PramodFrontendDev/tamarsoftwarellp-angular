@@ -1,0 +1,87 @@
+<!-- <section class="why-section">
+  <div class="section-container">
+    <div class="why-content">
+      <div class="why-left">
+        <span class="section-tag">Why Tamar</span>
+        <h2>Built for impact,<br />designed for trust</h2>
+
+        <div class="reasons-list">
+          @for (reason of reasons; track reason.title) {
+            <div class="reason-item">
+              <span class="reason-icon">{{ reason.icon }}</span>
+              <div>
+                <h4>{{ reason.title }}</h4>
+                <p>{{ reason.desc }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="why-right">
+        <div class="why-img-frame">
+          <img
+            src="https://pramodfrontenddev.github.io/tamarsoftware2/images/why-tamar-img.png"
+            alt="Why Tamar Software"
+          />
+          <div class="frame-accent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+
+<section class="why-tamar-main">
+
+  <div class="container">
+    <div class="section-tag">
+      WHY TAMAR
+    </div>
+
+    <h2>
+      Built for impact, 
+      designed for trust
+    </h2>
+    <div class="why-tamar">
+      <div class="left-side">
+
+    
+
+    <div
+      class="timeline-item"
+      *ngFor="let item of items; let i = index"
+      [class.active]="activeIndex === i"
+      (mouseenter)="setActive(i)">
+
+      <div class="number">
+        {{ (i + 1).toString().padStart(2,'0') }}
+      </div>
+
+      <div class="content">
+        <h4>{{ item.title }}</h4>
+        <p>{{ item.description }}</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="right-side">
+
+    <div class="image-wrapper">
+
+      <img
+        *ngFor="let item of items; let i=index"
+        [src]="item.image"
+        [class.active]="activeIndex === i">
+
+    </div>
+
+  </div>
+
+    </div>
+  </div>
+  
+</section>
+

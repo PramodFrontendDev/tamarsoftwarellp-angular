@@ -1,0 +1,110 @@
+@use 'swiper/css';
+@use 'swiper/css/navigation';
+@use 'swiper/css/pagination';
+
+/* ===== Tamar Software – Global Design Tokens ===== */
+/* Palette: Tech Mahindra dark navy + crimson red     */
+
+:root {
+  /* Backgrounds */
+  --bg-base:       #0b0c15;   /* deep dark navy – primary page bg */
+  --bg-surface:    #12131f;   /* slightly lighter surface */
+  --bg-card:       #181929;   /* card / panel bg */
+  --bg-card-hover: #1e1f32;   /* card hover state */
+  --bg-stats:      #0e0f1c;   /* stats band */
+
+  /* Accent – crimson red (Tech Mahindra) */
+  --accent:        #3d6fe8;
+  --accent-hover:  #2762ee;
+  --accent-light:  rgba(200, 16, 46, 0.12);
+  --accent-border: rgba(200, 16, 46, 0.25);
+
+  /* Text */
+  --text-primary:  #f0f1f5;
+  --text-secondary:#a8aabb;
+  --text-muted:    #636579;
+
+  /* Borders */
+  --border:        rgba(255,255,255,0.07);
+  --border-accent: rgba(200,16,46,0.2);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 0;
+  // background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 { margin: 0; line-height: 1.2; }
+p  { margin: 0; }
+img { max-width: 100%; height: auto; }
+a  { cursor: pointer; }
+
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+
+.container {
+  max-width: 1270px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+
+::ng-deep {
+  .swiper-pagination-bullet-active {
+    background: #fff !important;
+  }
+}
+
+.ts-section {
+  padding: 40px 0;
+}
+
+
+.section-content {
+    .ts-tag {
+        text-transform: uppercase;
+        font-size: 11px;
+        font-weight: 700;
+        color: #5b8cf7;
+        letter-spacing: .08em;
+    }
+    .ts-stitle {
+        color: #0d1b3e;
+        font-size: 36px;
+        font-weight: 500;
+    }
+
+    p {
+        color: #475467;
+        font-size: 15px;
+    }
+}
+
+
+.ts-btn-primary {
+    background: #5b8cf7;
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.02em;
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 14px rgba(91, 140, 247, 0.3);
+}
